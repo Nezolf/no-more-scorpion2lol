@@ -5,6 +5,8 @@
 - **Nombre de pseudos :** 2065 (dont 2054 uniques)
 - **Date :** 2026-11-28
 
+Note important : Tout les pseudo ont ete legerement chiffre afin d'eviter d'avoir des problemes
+
 ```
 xhtwunts2qtq___111___
 xhtwunts2qtq__111__
