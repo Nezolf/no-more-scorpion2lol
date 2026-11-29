@@ -1,4 +1,4 @@
-# 🛡️ TwitchAutoBan — Outil de bannissement préventif (Modération)
+# 🛡️ No More Scorpion2lol — Outil de bannissement préventif (Modération)
 
 Outil autonome pour Windows permettant aux **streameurs et modérateurs Twitch** de bannir automatiquement et en masse une liste connue de comptes multiples utilisés pour du harcèlement ciblé.
 
@@ -15,16 +15,16 @@ Outil autonome pour Windows permettant aux **streameurs et modérateurs Twitch**
 
 Vous n'avez **pas** besoin d'installer Python ni de toucher au code. Tout est regroupé dans un seul fichier exécutable (`.exe`).
 
-1. Sur cette page GitHub, regardez la colonne de droite et cliquez sur la section **Releases** *(ou cliquez directement sur **[la dernière version ici](https://github.com/TON_PSEUDO/NOM_DU_REPO/releases/latest)**)*.
-2. En bas de la page de version, dans l'encadré **Assets**, cliquez sur **`TwitchAutoBan.exe`** pour lancer le téléchargement.
-3. Placez le fichier `TwitchAutoBan.exe` dans un dossier dédié sur votre PC *(par exemple sur votre Bureau ou dans un dossier `Outils Twitch`)*, car il créera un petit fichier texte à côté de lui pour sauvegarder la liste.
+1. Sur cette page GitHub, regardez la colonne de droite et cliquez sur la section **Releases** *(ou cliquez directement sur **[la dernière version ici](https://github.com/Nezolf/no-more-scorpion2lol/releases/latest)**)*.
+2. En bas de la page de version, dans l'encadré **Assets**, cliquez sur **`NoMoreScorpion2lol.exe`** pour lancer le téléchargement.
+3. Placez le fichier `NoMoreScorpion2lol.exe` dans un dossier dédié sur votre PC *(par exemple sur votre Bureau ou dans un dossier `Outils Twitch`)*, car il créera un petit fichier texte à côté de lui pour sauvegarder la liste.
 
 ---
 
 ## 🚀 2. Comment l'utiliser
 
 ### Étape A : Lancer le programme (Alerte Windows)
-Double-cliquez sur **`TwitchAutoBan.exe`**.
+Double-cliquez sur **`NoMoreScorpion2lol.exe`**.
 
 > 💡 **Windows bloque le lancement avec un écran bleu ?**  
 > C'est normal : comme il s'agit d'un outil communautaire gratuit (non signé numériquement auprès de Microsoft), Windows affiche une protection par défaut.  
